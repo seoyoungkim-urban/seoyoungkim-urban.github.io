@@ -9,55 +9,53 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+title                    : "Seoyoung Kim"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
-                                                           # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+name                     : &name "Seoyoung Kim"
+description              : &description "Ph.D. Candidate in Urban Engineering at Yonsei University"
+url                      : https://seoyoungkim-urban.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "seoyoungkim-urban/seoyoungkim-urban.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  avatar           : "profile.png" # /images/ 폴더에 본인 사진을 profile.png 이름으로 업로드하세요
+  name             : "Seoyoung Kim"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
-  uri              : # URL
-  email            : "none@example.org" 
+  bio              : "Ph.D. Candidate in Urban Engineering at Yonsei University"
+  location         : "Seoul, South Korea"
+  employer         : "Yonsei University"
+  uri              : "https://sites.google.com/yonsei.ac.kr/updl/"
+  email            : "sykim16@yonsei.ac.kr"
 
   # Academic websites
   academia         : # URL
-  arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  arxiv            : # URL
+  googlescholar    : "https://scholar.google.com/citations?user=unhVe0QAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : "https://orcid.org/0009-0006-6292-6353"
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : # URL
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
 
-
   # Repositories and software development
-  bitbucket        : # Username - Update with your username on the site
+  bitbucket        : # Username
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "seoyoungkim-urban"
   kaggle           : # Username  
-  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
+  stackoverflow    : # User number or user number and name
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -66,7 +64,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "%EC%84%9C%EC%98%81-%EA%B9%80-b57b39320"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -89,7 +87,7 @@ publication_category:
   manuscripts:
     title: 'Journal Articles'    
   conferences:
-    title: 'Conference Papers'
+    title: 'Conference Proceedings'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
@@ -97,7 +95,7 @@ breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
 future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false      #change to true to add link to talkmap on talks page
+talkmap_link             : false      # change to true to add link to talkmap on talks page
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
   disqus:
@@ -125,7 +123,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
@@ -162,39 +160,39 @@ analytics:
 
 # Reading Files
 include:
-  - .htaccess
-  - _pages
-  - files
+- .htaccess
+- _pages
+- files
 exclude:
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - .asset-cache
-  - .bundle
-  - .github
-  - .jekyll-assets-cache
-  - .sass-cache
-  - assets/js/_main.js
-  - assets/js/plugins
-  - assets/js/vendor
-  - CHANGELOG
-  - Capfile
-  - config
-  - Dockerfile
-  - Gemfile
-  - Gruntfile.js
-  - gulpfile.js
-  - LICENSE
-  - local
-  - log
-  - node_modules
-  - package.json*
-  - Rakefile
-  - README
-  - tmp
-  - vendor
+- "*.sublime-project"
+- "*.sublime-workspace"
+- .asset-cache
+- .bundle
+- .github
+- .jekyll-assets-cache
+- .sass-cache
+- assets/js/_main.js
+- assets/js/plugins
+- assets/js/vendor
+- CHANGELOG
+- Capfile
+- config
+- Dockerfile
+- Gemfile
+- Gruntfile.js
+- gulpfile.js
+- LICENSE
+- local
+- log
+- node_modules
+- package.json*
+- Rakefile
+- README
+- tmp
+- vendor
 keep_files:
-  - .git
-  - .svn
+- .git
+- .svn
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
@@ -239,7 +237,7 @@ collections:
 # These settings control how pages and collections are included in the site
 defaults:
   # _posts
-  - scope:
+- scope:
       path: ""
       type: posts
     values:
@@ -250,14 +248,14 @@ defaults:
       share: true
       related: true
   # _pages
-  - scope:
+- scope:
       path: ""
       type: pages
     values:
       layout: single
       author_profile: true
   # _teaching
-  - scope:
+- scope:
       path: ""
       type: teaching
     values:
@@ -266,7 +264,7 @@ defaults:
       share: true
       comments: true
   # _publications
-  - scope:
+- scope:
       path: ""
       type: publications
     values:
@@ -275,7 +273,7 @@ defaults:
       share: true
       comments: true
   # _portfolio
-  - scope:
+- scope:
       path: ""
       type: portfolio
     values:
@@ -284,7 +282,7 @@ defaults:
       share: true
       comment: true
   # _talks
-  - scope:
+- scope:
       path: ""
       type: talks
     values:
@@ -303,26 +301,26 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: Etc/UTC # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Seoul # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
 plugins:
-  - jekyll-feed
-  - jekyll-gist
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-redirect-from
-  - jemoji
+- jekyll-feed
+- jekyll-gist
+- jekyll-paginate
+- jekyll-sitemap
+- jekyll-redirect-from
+- jemoji
 
 # Mimic GitHub Pages with --safe
 whitelist:
-  - jekyll-feed
-  - jekyll-gist
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-redirect-from
-  - jemoji
+- jekyll-feed
+- jekyll-gist
+- jekyll-paginate
+- jekyll-sitemap
+- jekyll-redirect-from
+- jemoji
 
 
 # Archives
