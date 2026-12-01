@@ -29,9 +29,9 @@ My research focuses on data-driven urban planning, spatial analytics, and urban 
 ---
 
 ### Selected Publications
-* **Gu, H.\*, Kim, S.\*, & Jung, M.\*** (2026). Data-driven urban planning for proactive crowd management: Lessons from the 2022 Seoul Halloween crowd crush. ***Cities***, 168, 106418. [\[DOI\]](https://doi.org/10.1016/j.cities.2025.106418) *(\*Co-first authors)*
-* **Lee, S., Gu, H., Kim, S., & Kim, K.** (2026). Resilience of urban vitality for sustainable urban planning: Insights from Seoul’s COVID-19 pandemic resistance, recovery, and adaptation. ***Sustainable Cities and Society***, 107232. [\[DOI\]](https://doi.org/10.1016/j.scs.2026.107232)
-* **Han, S.-U., Kim, S., Gu, H., & Kim, K.** (2026). External effects of an environmentally upgraded locally unwanted land use: Evidence from the Mapo Resource Recovery Facility. ***Housing Studies Review***, 34(1), 61–89. [\[DOI\]](http://dx.doi.org/10.24957/hsr.2026.34.1.61)
-* **Kim, S., & Kim, K.** (2025). Spatial determinants of illegal waste disposal in urban environment: A case study of Yongsan-gu, Seoul. ***Journal of the Korean Association of Geographic Information Studies***, 28(2), 1–15. [\[DOI\]](https://doi.org/10.11108/KAGIS.2025.28.2.001)
+* **Gu, H.\*, Kim, S.\*, & Jung, M.\*** (2026). Data-driven urban planning for proactive crowd management: Lessons from the 2022 Seoul Halloween crowd crush. ***Cities***, 168, 106418. [DOI](https://doi.org/10.1016/j.cities.2025.106418) (*Co-first authors*)
+* **Lee, S., Gu, H., Kim, S., & Kim, K.** (2026). Resilience of urban vitality for sustainable urban planning: Insights from Seoul’s COVID-19 pandemic resistance, recovery, and adaptation. ***Sustainable Cities and Society***, 107232. [DOI](https://doi.org/10.1016/j.scs.2026.107232)
+* **Han, S.-U., Kim, S., Gu, H., & Kim, K.** (2026). External effects of an environmentally upgraded locally unwanted land use: Evidence from the Mapo Resource Recovery Facility. ***Housing Studies Review***, 34(1), 61–89. [DOI](http://dx.doi.org/10.24957/hsr.2026.34.1.61)
+* **Kim, S., & Kim, K.** (2025). Spatial determinants of illegal waste disposal in urban environment: A case study of Yongsan-gu, Seoul. ***Journal of the Korean Association of Geographic Information Studies***, 28(2), 1–15. [DOI](https://doi.org/10.11108/KAGIS.2025.28.2.001)
 
 *(For the complete list of journal articles and conference proceedings, please visit the [Publications](/publications/) tab.)*
