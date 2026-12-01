@@ -5,10 +5,12 @@ main:
 
   - title: "CV"
     url: /cv/
-
+    
+  - title: "Teaching"
+    url: /teaching/
+  
   # 아래 항목들은 추후 별도 페이지로 채운 뒤 앞의 '#'을 지우면 상단 메뉴에 다시 나타납니다.
-  # - title: "Teaching"
-  #   url: /teaching/
+
 
   # - title: "Portfolio"
   #   url: /portfolio/
