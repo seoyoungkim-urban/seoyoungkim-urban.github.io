@@ -13,9 +13,9 @@ title                    : "Seoyoung Kim"
 title_separator          : "-"
 name                     : &name "Seoyoung Kim"
 description              : &description "Ph.D. Candidate in Urban Engineering at Yonsei University"
-url                      : https://YOUR_GITHUB_USERNAME.github.io # 본인 GitHub 아이디로 변경하세요
+url                      : https://seoyoungkim-urban.github.io # 본인 GitHub 아이디로 변경하세요
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME.github.io" # 본인 GitHub 아이디로 변경하세요
+repository               : "seoyoungkim-urban/seoyoungkim-urban.github.io" # 본인 GitHub 아이디로 변경하세요
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -28,16 +28,16 @@ author:
   bio              : "Ph.D. Candidate in Urban Engineering at Yonsei University"
   location         : "Seoul, South Korea"
   employer         : "Yonsei University"
-  uri              : # URL
+  uri              : # https://sites.google.com/yonsei.ac.kr/updl/
   email            : "sykim16@yonsei.ac.kr"
 
   # Academic websites (보유한 링크만 채워 넣으세요. 비워두면 아이콘이 숨겨집니다)
   academia         : # URL
   arxiv            : # URL
-  googlescholar    : # 본인 Google Scholar URL 입력
+  googlescholar    : # https://scholar.google.co.kr/citations?hl=ko&view_op=list_works&gmla=AN_4Zu_bGqSntfQxyAUBeMm8l5Pfj0z3SGpu4tAMtiTJ6bcuS9OTI3-mEo84fBepeP7oovcMHGYW_UfhO8kGPVokWVxGJl52Qzu-tEosmZeain73sDQtirtfAA5GEvE&user=unhVe0QAAAAJ
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : # 본인 ORCID URL 입력
+  orcid            : # https://orcid.org/0009-0006-6292-6353
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL
@@ -49,7 +49,7 @@ author:
   bitbucket        : # Username
   codepen          : # Username
   dribbble         : # Username
-  github           : # 본인 GitHub 아이디 입력
+  github           : # y600123@gmail.com
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name
 
@@ -64,7 +64,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # 본인 LinkedIn 아이디 입력
+  linkedin         : # https://www.linkedin.com/in/%EC%84%9C%EC%98%81-%EA%B9%80-b57b39320/
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
