@@ -22,7 +22,7 @@ repository               : "seoyoungkim-urban/seoyoungkim-urban.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png" # /images/ 폴더에 본인 사진을 profile.png 이름으로 업로드하세요
+  avatar           : "profile.jpg" # /images/ 폴더에 본인 사진을 profile.png 이름으로 업로드하세요
   name             : "Seoyoung Kim"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. Candidate in Urban Engineering at Yonsei University"
