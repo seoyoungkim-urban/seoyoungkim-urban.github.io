@@ -3,8 +3,8 @@ main:
     url: /about/
   - title: Research
     url: /research/
-  - title: Writing
-    url: /writing/
+ # - title: Writing
+ #   url: /writing/
   - title: Activities
     url: /activities/
   - title: CV
