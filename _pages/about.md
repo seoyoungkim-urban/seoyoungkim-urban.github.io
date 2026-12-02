@@ -4,10 +4,30 @@ title: Home
 permalink: /
 home: true
 author_profile: false
-description: Seoyoung Kim — researcher and analyst exploring cities, economics and the way we live.
+description: Seoyoung Kim, doctoral researcher at Yonsei University. Urban economics, rail accessibility, housing markets and urban spatial structure.
 ---
-<section class="hero"><div class="hero-copy"><p class="eyebrow">RESEARCHER &nbsp; / &nbsp; ANALYST &nbsp; / &nbsp; WRITER</p><h1>Curiosity.<br>Perspective.<br><em>Impact.</em></h1><p class="intro">Hi, I’m Seoyoung.</p><p class="lead">I explore how cities work, how people make decisions, and how data can help us see the world differently.</p><p class="caption">Ph.D. Candidate in Urban Engineering · Yonsei University</p><div class="actions"><a class="button" href="{{ '/about/' | relative_url }}">Get to know me ↗</a><a class="text-link" href="{{ '/cv/' | relative_url }}">View my CV ↗</a></div></div><figure class="portrait-frame"><img class="portrait" src="{{ '/images/profile.jpg' | relative_url }}" alt="Portrait of Seoyoung Kim"><div class="portrait-fallback" hidden><span>SK.</span><small>PORTRAIT</small></div><figcaption>SEOYOUNG KIM <span>SEOUL, KR</span></figcaption></figure></section>
-<section class="statement section"><p class="eyebrow">01 / A LITTLE ABOUT ME</p><div><h2>I look at places through the lens of people, economics and evidence.</h2><p>My work brings together urban planning, quantitative analysis and real estate economics. I am interested in turning complex questions into clear insights that can inform decisions beyond academia.</p><a class="text-link" href="{{ '/about/' | relative_url }}">More about my background ↗</a></div></section>
-<section class="section achievements"><div class="section-head"><p class="eyebrow">02 / SELECTED ACHIEVEMENTS</p><a href="{{ '/activities/' | relative_url }}">Recognition &amp; activities ↗</a></div><div class="metrics"><div><strong>06</strong><span>Peer-reviewed journal articles</span></div><div><strong>26</strong><span>Conference contributions</span></div><div><strong>NRF</strong><span>Doctoral research fellowship</span></div></div></section>
-<section class="section"><div class="section-head"><p class="eyebrow">03 / WHAT I DO</p></div><div class="work-list"><a class="work" href="{{ '/research/' | relative_url }}"><span>01</span><div><h2>Research</h2><p>Urban economics, transport accessibility and housing markets.</p></div><b>↗</b></a><a class="work" href="{{ '/writing/' | relative_url }}"><span>02</span><div><h2>Writing</h2><p>Questions about the cities we live in and the choices we make.</p></div><b>↗</b></a><a class="work" href="{{ '/activities/' | relative_url }}"><span>03</span><div><h2>Leadership &amp; engagement</h2><p>Academic community building, teaching and professional exchange.</p></div><b>↗</b></a></div></section>
-<section class="section selected"><div class="section-head"><p class="eyebrow">04 / SELECTED WORK</p><a href="{{ '/publications/' | relative_url }}">All publications ↗</a></div><div class="card-grid two"><article><p class="eyebrow">RESEARCH · BEST PAPER AWARD 2026</p><h3>When does a railway begin to matter?</h3><p>Investigating housing market responses across the announcement, construction and opening of regional express rail.</p><a href="{{ '/research/#rail' | relative_url }}">Explore the research ↗</a></article><article><p class="eyebrow">WRITING · PERSPECTIVES</p><h3>Who gets to buy time?</h3><p>Considering the relationship between housing costs, access to opportunity and the time we spend moving through cities.</p><a href="{{ '/writing/#time' | relative_url }}">Read the note ↗</a></article></div></section>
+<section class="hero">
+  <div>
+    <h1>Seoyoung Kim</h1>
+    <p class="position">Ph.D. Candidate in Urban Engineering<br>Yonsei University</p>
+    <p class="fields">Urban Economics · Transportation · Housing Markets</p>
+    <p>I study how transport infrastructure and spatial structure shape housing markets, urban activity, and residential experiences. My primary research examines how rail investments and changes in accessibility are reflected in housing prices, with a particular focus on the Seoul metropolitan area.</p>
+    <p>My broader work explores urban vitality, spatial patterns of human activity, and the relationship between residential environments and well-being.</p>
+    <div class="actions"><a class="button" href="{{ '/research/' | relative_url }}">Research</a><a href="{{ '/files/CV_Seoyoung_Kim.pdf' | relative_url }}">Download CV (PDF)</a><a href="{{ '/contact/' | relative_url }}">Contact</a></div>
+  </div>
+  <figure class="portrait-frame"><img class="portrait" src="{{ '/images/profile.jpg' | relative_url }}" alt="Portrait of Seoyoung Kim" fetchpriority="high"></figure>
+</section>
+<section class="section"><div class="section-head"><h2>Research interests</h2><a href="{{ '/research/' | relative_url }}">All research →</a></div>
+  <div class="research-list">
+    <article><p class="caption">Primary research</p><h3><a href="{{ '/research/#rail' | relative_url }}">Transportation and Housing Economics</a></h3><p>Rail accessibility, housing price capitalization, and station-area housing markets.</p></article>
+    <article><h3><a href="{{ '/research/#urban' | relative_url }}">Urban Spatial Structure and Dynamics</a></h3><p>Urban centrality, human activity, vitality, resilience, and spatial safety.</p></article>
+    <article><h3><a href="{{ '/research/#residential' | relative_url }}">Residential Environments and Social Outcomes</a></h3><p>Residential satisfaction, social mix, social capital, and rural migration experiences.</p></article>
+  </div>
+</section>
+<section class="section"><div class="section-head"><h2>Selected research</h2><a href="{{ '/publications/' | relative_url }}">All publications →</a></div>
+<div class="research-list">
+<article><p class="caption">Ongoing research · Best Paper Award, KREAA 2026</p><h3><a href="{{ '/research/#rail' | relative_url }}">Housing price responses to regional express rail development</a></h3><p>Evidence from the announcement, construction, and opening stages of the GTX network.</p></article>
+<article><p class="caption">Cities · 2026 · Co-first author</p><h3><a href="https://doi.org/10.1016/j.cities.2025.106418">Data-driven urban planning for proactive crowd management: Lessons from the 2022 Seoul Halloween crowd crush</a></h3></article>
+<article><p class="caption">Sustainable Cities and Society · 2026 · Co-author</p><h3><a href="https://doi.org/10.1016/j.scs.2026.107232">Resilience of urban vitality under external shocks: Planning insights from Seoul during the COVID-19 pandemic</a></h3></article>
+</div></section>
+<section class="section"><div class="section-head"><h2>Selected recognition</h2><a href="{{ '/activities/' | relative_url }}">Activities →</a></div><ul class="plain-list"><li>2026 · Doctoral Student Research Fellowship, National Research Foundation of Korea</li><li>2026 · Best Paper Award, Korea Real Estate Analysts Association</li><li>2025 · Outstanding Paper Award, Korea Real Estate Analysts Association</li></ul></section>
