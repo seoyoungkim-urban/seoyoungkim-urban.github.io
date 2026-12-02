@@ -1,13 +1,18 @@
 # main links
 main:
-  - title: "Publications"
-    url: /publications/
-
-  - title: "Teaching"
-    url: /teaching/
-
-  - title: "CV"
+  - title: About
+    url: /about/
+  - title: Research
+    url: /research/
+  - title: Writing
+    url: /writing/
+  - title: Activities
+    url: /activities/
+  - title: CV
     url: /cv/
+  - title: Contact
+    url: /contact/
+
   
   
   # 아래 항목들은 추후 별도 페이지로 채운 뒤 앞의 '#'을 지우면 상단 메뉴에 다시 나타납니다.
