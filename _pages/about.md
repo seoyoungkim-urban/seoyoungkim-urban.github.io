@@ -1,37 +1,13 @@
 ---
+layout: personal
+title: Home
 permalink: /
-title: "About Me"
-author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
+home: true
+author_profile: false
+description: Seoyoung Kim — researcher and analyst exploring cities, economics and the way we live.
 ---
-
-I am a **Ph.D. Candidate** in the Department of Urban Planning and Engineering at **Yonsei University** (Integrated M.S.–Ph.D. Program; doctoral coursework completed in February 2026), where I also received my B.S. in Urban Engineering. Currently, I serve as the **Chair of the Student Committee** at the **Korea Planning Association** and am a recipient of the **Doctoral Student Research Fellowship** from the **National Research Foundation of Korea (NRF)**.
-
-My research focuses on data-driven urban planning, spatial analytics, and urban economics to build safer, more resilient, and sustainable cities. Combining spatial big data, GIS, Space Syntax, and econometric modeling, I investigate how urban infrastructure, housing markets, and human mobility interact across metropolitan and regional scales.
-
-### Research Interests
-* **Data-Driven Urban Planning & Smart Cities:** Spatial big data analytics, proactive crowd management and urban safety (digital twin frameworks), urban vitality and commercial district dynamics, and urban resilience.
-* **Housing, Real Estate & Transportation Economics:** Spatial determinants of housing prices, transit-oriented development and rail accessibility premiums (GTX and subway networks), socially mixed public rental housing, and housing demand elasticity.
-* **Regional Development & Urban Sustainability:** Regional industrial competitiveness and total factor productivity, rural return migration and social capital, and local externalities of environmental infrastructure.
-
----
-
-### Recent News
-* **[Nov. 2026]** Awarded the **Best Paper Award** at the *2026 Fall Conference of the Korea Real Estate Analysts Association* for our study on housing price trajectories around Regional Express Rail (GTX) stations, and the **Encouragement Award** in the *2026 Gyeonggi Life Survey (GLS) Research Paper Competition* (Gyeonggi Research Institute).
-* **[Oct. 2026]** Received the **Excellence Award** at the *2026 2nd Regional–University Co-Growth Research Competition* hosted by the National Research Foundation of Korea (NRF).
-* **[Sep. 2026]** Selected for the **Doctoral Student Research Fellowship** by the *National Research Foundation of Korea (NRF)* (Sep. 2026 – Aug. 2028).
-* **[2026]** Published peer-reviewed journal articles in ***Cities*** (SSCI, co-first author), ***Sustainable Cities and Society*** (SCIE), and ***Housing Studies Review*** (KCI).
-* **[Dec. 2025]** Received the **Best Paper Award** at the *2025 Fall Conference of the Korea Real Estate Policy Association* for our research on commercial district vitality in Seongsu-dong, Seoul.
-* **[Nov. 2025]** Awarded the **Outstanding Paper Award** at the *2025 Fall Conference of The Korea Real Estate Analysts Association*.
-
----
-
-### Selected Publications
-* **Gu, H.\*, Kim, S.\*, & Jung, M.\*** (2026). Data-driven urban planning for proactive crowd management: Lessons from the 2022 Seoul Halloween crowd crush. ***Cities***, 168, 106418. [DOI](https://doi.org/10.1016/j.cities.2025.106418) (*Co-first authors*)
-* **Lee, S., Gu, H., Kim, S., & Kim, K.** (2026). Resilience of urban vitality for sustainable urban planning: Insights from Seoul’s COVID-19 pandemic resistance, recovery, and adaptation. ***Sustainable Cities and Society***, 107232. [DOI](https://doi.org/10.1016/j.scs.2026.107232)
-* **Han, S.-U., Kim, S., Gu, H., & Kim, K.** (2026). External effects of an environmentally upgraded locally unwanted land use: Evidence from the Mapo Resource Recovery Facility. ***Housing Studies Review***, 34(1), 61–89. [DOI](http://dx.doi.org/10.24957/hsr.2026.34.1.61)
-* **Kim, S., & Kim, K.** (2025). Spatial determinants of illegal waste disposal in urban environment: A case study of Yongsan-gu, Seoul. ***Journal of the Korean Association of Geographic Information Studies***, 28(2), 1–15. [DOI](https://doi.org/10.11108/KAGIS.2025.28.2.001)
-
-*(For the complete list of journal articles and conference proceedings, please visit the [Publications](/publications/) tab.)*
+<section class="hero"><div class="hero-copy"><p class="eyebrow">RESEARCHER &nbsp; / &nbsp; ANALYST &nbsp; / &nbsp; WRITER</p><h1>Curiosity.<br>Perspective.<br><em>Impact.</em></h1><p class="intro">Hi, I’m Seoyoung.</p><p class="lead">I explore how cities work, how people make decisions, and how data can help us see the world differently.</p><p class="caption">Ph.D. Candidate in Urban Engineering · Yonsei University</p><div class="actions"><a class="button" href="{{ '/about/' | relative_url }}">Get to know me ↗</a><a class="text-link" href="{{ '/cv/' | relative_url }}">View my CV ↗</a></div></div><figure class="portrait-frame"><img class="portrait" src="{{ '/images/profile.jpg' | relative_url }}" alt="Portrait of Seoyoung Kim"><div class="portrait-fallback" hidden><span>SK.</span><small>PORTRAIT</small></div><figcaption>SEOYOUNG KIM <span>SEOUL, KR</span></figcaption></figure></section>
+<section class="statement section"><p class="eyebrow">01 / A LITTLE ABOUT ME</p><div><h2>I look at places through the lens of people, economics and evidence.</h2><p>My work brings together urban planning, quantitative analysis and real estate economics. I am interested in turning complex questions into clear insights that can inform decisions beyond academia.</p><a class="text-link" href="{{ '/about/' | relative_url }}">More about my background ↗</a></div></section>
+<section class="section achievements"><div class="section-head"><p class="eyebrow">02 / SELECTED ACHIEVEMENTS</p><a href="{{ '/activities/' | relative_url }}">Recognition &amp; activities ↗</a></div><div class="metrics"><div><strong>06</strong><span>Peer-reviewed journal articles</span></div><div><strong>26</strong><span>Conference contributions</span></div><div><strong>NRF</strong><span>Doctoral research fellowship</span></div></div></section>
+<section class="section"><div class="section-head"><p class="eyebrow">03 / WHAT I DO</p></div><div class="work-list"><a class="work" href="{{ '/research/' | relative_url }}"><span>01</span><div><h2>Research</h2><p>Urban economics, transport accessibility and housing markets.</p></div><b>↗</b></a><a class="work" href="{{ '/writing/' | relative_url }}"><span>02</span><div><h2>Writing</h2><p>Questions about the cities we live in and the choices we make.</p></div><b>↗</b></a><a class="work" href="{{ '/activities/' | relative_url }}"><span>03</span><div><h2>Leadership &amp; engagement</h2><p>Academic community building, teaching and professional exchange.</p></div><b>↗</b></a></div></section>
+<section class="section selected"><div class="section-head"><p class="eyebrow">04 / SELECTED WORK</p><a href="{{ '/publications/' | relative_url }}">All publications ↗</a></div><div class="card-grid two"><article><p class="eyebrow">RESEARCH · BEST PAPER AWARD 2026</p><h3>When does a railway begin to matter?</h3><p>Investigating housing market responses across the announcement, construction and opening of regional express rail.</p><a href="{{ '/research/#rail' | relative_url }}">Explore the research ↗</a></article><article><p class="eyebrow">WRITING · PERSPECTIVES</p><h3>Who gets to buy time?</h3><p>Considering the relationship between housing costs, access to opportunity and the time we spend moving through cities.</p><a href="{{ '/writing/#time' | relative_url }}">Read the note ↗</a></article></div></section>
